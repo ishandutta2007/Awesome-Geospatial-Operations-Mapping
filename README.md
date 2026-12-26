@@ -1,48 +1,41 @@
-# Awesome-Geospatial-Operations-Mapping
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Geospatial Operations &amp; Mapping Banner" width="100%" />
+</p>
 
-# Awesome-Geospatial-Operations-Mapping
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Geospatial-Operations%20%26%20Mapping-0ea5e9?style=flat-square&logo=leaflet&logoColor=white" alt="Geospatial Operations &amp; Mapping" />
+  <img src="https://img.shields.io/badge/Web%20GIS-Vector%20Tiles%20%26%20Telemetry-10b981?style=flat-square" alt="Web GIS Vector Tiles and Telemetry" />
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-## Top Geospatial Operations & Mapping Ecosystem
+# 🌍 Awesome Geospatial Operations & Mapping
 
+> **Curated Directory of Enterprise SaaS Platforms & Open-Source Web GIS Projects**  
+> *Focused on Collaborative Operational Mapping, Real-Time Situational Awareness, Vector Tile Servers, Spatial Telemetry & Cloud-Native GIS*  
+> **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Geospatial Operations & Mapping**. These tools power real-time operational common operating pictures (COP), collaborative browser-based map editing, high-speed vector and raster tile serving, live fleet/asset telemetry overlays, and mission-critical spatial decision support.
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+**Category leaders** include Palantir Gaia, Hexagon M.App Enterprise, Esri ArcGIS, Mapbox, BlackSky Spectra, CARTO, Felt, Kepler.gl (Foursquare Studio), Orbital Insight (Privateer), and QGIS Cloud.
 
-*Focused on Collaborative Operational Mapping, Real-Time Situational Awareness, Vector Tile Servers & Spatial Web GIS*  
+**Open-source emphasis**: This list highlights active open-source projects for self-hosted Web GIS portals, high-performance vector tile servers, 3D digital twins, routing engines, and real-time geofencing—ideal for operations centers, emergency response teams, logistics engineers, and GIS developers building sovereign, vendor-lock-in-free mapping platforms.
 
-**Last updated: December 2026**
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+## 📊 Sector Overview & Market Dynamics
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Geospatial Operations & Mapping**. These tools enable real-time operational common operating pictures (COP), collaborative browser-based map editing, high-speed vector/raster tile serving, live fleet/asset telemetry overlays, and mission-critical spatial decision support.
+The global geospatial analytics and mapping market is estimated at **$49.1 billion** in 2026 for software platforms and analytics services alone (and **$108B–$117B+** when including hardware, GNSS, and broader GIS infrastructure), growing at a **13%–14% CAGR**. The sector is **moderately concentrated at the top**—where enterprise incumbents like Esri, Hexagon AB, and Palantir command large government and defense contracts—while remaining **heavily fragmented across the broader ecosystem** due to specialized GeoAI startups, cloud-native data warehouse tools, and open-source mapping stacks.
 
-
-
-**Examples** include Palantir Gaia, Esri ArcGIS, CARTO, Mapbox, Felt, Kepler.gl, QGIS Cloud, Hexagon M.App, Orbital Insight, and BlackSky (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted web GIS portals, high-performance vector tile servers, collaborative mapping engines, and real-time telemetry visualization — ideal for operations centers, emergency response teams, logistics engineers, and GIS developers building sovereign, vendor-lock-in-free mapping platforms.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,203 +50,125 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Felt](https://felt.com)** | Modern, browser-native collaborative mapping platform enabling teams to upload spatial files, draw annotations, style layers, and share interactive maps instantly. | Team/Business from ~$199–$749/mo (~$49–$59/mo extra seats); Developer add-on from $1,000/mo | Free forever tier for individuals with capped public map views and Felt AI credits (free viewers on all plans) | ~$50M–$100M est. valuation ($34.5M funding) |
 | **[QGIS Cloud](https://qgiscloud.com)** | Hosted spatial data infrastructure allowing QGIS desktop users to publish maps, OGC web services (WMS/WFS), and PostGIS databases directly to the web. | Pro tier at €65/mo (adds private password-protected maps and web editing) | Free forever Basic tier: 1 PostGIS DB, 50 MB storage, max 10 concurrent connections, public maps only (non-commercial) | Private Swiss SMB (Sourcepole AG; revenue/valuation not publicly disclosed) |
 
+## 🛠️ Open-Source GitHub Projects
 
+Sorted by GitHub star count (descending):
 
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[MapLibre GL JS / MapLibre Native](https://github.com)**  
-
-  Community-governed, open-source WebGL/Metal/Vulkan map rendering engines for interactive vector tile maps across web browsers, iOS, and Android.
-
-
-
-- **[Kepler.gl](https://github.com)**  
-
-  Open-source, GPU-accelerated web application for exploratory visual analysis of massive spatiotemporal movement, trajectory, and operational datasets.
-
-
-
-- **[deck.gl](https://github.com)**  
-
-  High-performance WebGL2/WebGPU visual data framework engineered for rendering millions of live geospatial points, arcs, 3D buildings, and telemetry streams.
-
-
-
-- **[TerriaJS](https://github.com)**  
-
-  Open-source framework for building rich, federated 3D/2D spatial data catalogs and operational digital twins powered by CesiumJS and Leaflet.
-
-
-
-- **[MapStore](https://github.com)**  
-
-  Open-source WebGIS framework built on OpenLayers, Leaflet, and Cesium enabling organizations to create, manage, and share operational maps and dashboards.
-
-
-
-- **[GeoNode](https://github.com)**  
-
-  Open-source geospatial content management system (CMS) and spatial data infrastructure (SDI) for publishing, styling, and collaborating on operational map layers.
-
-
-
-- **[Lizmap Web Client](https://github.com)**  
-
-  Open-source web application that turns QGIS Server projects into full-featured, permission-controlled web GIS portals with editing and reporting tools.
-
-
-
-- **[QGIS Server](https://github.com)**  
-
-  Open-source FastCGI/WMS/WFS/WCS map server reusing QGIS desktop cartography rules to render consistent operational maps over standard OGC protocols.
-
-
-
-- **[GeoServer](https://github.com)**  
-
-  Enterprise-grade open-source Java server for publishing, editing, and styling vector and raster geospatial data via OGC standards.
-
-
-
-- **[Martin (MapLibre Tile Server)](https://github.com)**  
-
-  Blazing-fast open-source Rust vector tile server generating Mapbox Vector Tiles (MVT) on the fly directly from PostGIS, PMTiles, and MBTiles.
-
-
-
-- **[pg_tileserv & pg_featureserv (Crunchy Data)](https://github.com)**  
-
-  Lightweight Go microservices exposing PostGIS spatial tables and SQL functions directly as dynamic vector tiles and OGC API Features endpoints.
-
-
-
-- **[Tegola](https://github.com)**  
-
-  Open-source vector tile server written in Go supporting PostGIS, GeoPackage, and SAP HANA Spatial with built-in tile caching.
-
-
-
-- **[TileServer GL](https://github.com)**  
-
-  Open-source map server supporting both vector and raster tiles, server-side rendering, and custom MapLibre GL styles from MBTiles and PMTiles.
-
-
-
-- **[PMTiles & Tippecanoe](https://github.com)**  
-
-  Cloud-native single-file archive format and CLI builder enabling serverless vector and raster map tile hosting directly from S3-compatible object storage.
-
-
-
-- **[OpenLayers](https://github.com)**  
-
-  Feature-rich, battle-tested open-source JavaScript library for building complex web mapping applications supporting virtually every OGC standard and projection.
-
-
-
-- **[Leaflet](https://github.com)**  
-
+- **[Leaflet](https://github.com/Leaflet/Leaflet)** [![GitHub stars](https://img.shields.io/github/stars/Leaflet/Leaflet?style=social&color=white)](https://github.com/Leaflet/Leaflet/stargazers)  
   Lightweight, mobile-friendly open-source JavaScript library with a massive plugin ecosystem for interactive 2D operational web maps.
 
-
-
-- **[CesiumJS](https://github.com)**  
-
+- **[CesiumJS](https://github.com/CesiumGS/cesium)** [![GitHub stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white)](https://github.com/CesiumGS/cesium/stargazers)  
   Open-source 3D geospatial engine for streaming global terrain, 3D Tiles, photogrammetry, and time-dynamic operational assets on a virtual globe.
 
+- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
+  Leading free and open-source desktop & server GIS platform for spatial analysis, cartography, and publishing OGC operational map services.
 
+- **[deck.gl](https://github.com/visgl/deck.gl)** [![GitHub stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
+  High-performance WebGL2/WebGPU visual data framework engineered for rendering millions of live geospatial points, arcs, 3D buildings, and telemetry streams.
 
-- **[OpenStreetMap / iD Editor & Overpass API](https://github.com)**  
+- **[OpenLayers](https://github.com/OpenLayers/openlayers)** [![GitHub stars](https://img.shields.io/github/stars/OpenLayers/openlayers?style=social&color=white)](https://github.com/OpenLayers/openlayers/stargazers)  
+  Feature-rich, battle-tested open-source JavaScript library for building complex web mapping applications supporting virtually every OGC standard and projection.
 
-  Foundational open-source collaborative map editing stack and read-optimized spatial query engine powering global base-map operations.
+- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white)](https://github.com/maplibre/maplibre-gl-js/stargazers)  
+  Community-governed, open-source WebGL map rendering engine for interactive vector tile maps across web browsers.
 
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
+  Open-source, GPU-accelerated web application for exploratory visual analysis of massive spatiotemporal movement, trajectory, and operational datasets.
 
+- **[Turf.js](https://github.com/Turfjs/turf)** [![GitHub stars](https://img.shields.io/github/stars/Turfjs/turf?style=social&color=white)](https://github.com/Turfjs/turf/stargazers)  
+  Modular geospatial analysis engine for JavaScript and TypeScript supporting spatial joins, buffers, intersections, and GeoJSON operations.
 
-- **[Nominatim & Pelias](https://github.com)**  
-
-  Open-source geocoding and reverse-geocoding engines transforming addresses, coordinates, and points of interest into actionable map locations.
-
-
-
-- **[OpenRouteService & OSRM & Valhalla](https://github.com)**  
-
-  High-performance open-source routing engines for turn-by-turn navigation, isochrone reachability analysis, fleet matrix optimization, and multimodal logistics.
-
-
-
-- **[Tile38](https://github.com)**  
-
+- **[Tile38](https://github.com/tidwall/tile38)** [![GitHub stars](https://img.shields.io/github/stars/tidwall/tile38?style=social&color=white)](https://github.com/tidwall/tile38/stargazers)  
   Ultra-fast open-source in-memory geolocation database and real-time geofencing server for tracking live fleets, mobile assets, and spatial triggers.
 
+- **[Traccar](https://github.com/traccar/traccar)** [![GitHub stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
+  Open-source real-time GPS fleet tracking and live operational telemetry mapping server supporting 200+ GPS protocols.
 
+- **[OSRM (osrm-backend)](https://github.com/Project-OSRM/osrm-backend)** [![GitHub stars](https://img.shields.io/github/stars/Project-OSRM/osrm-backend?style=social&color=white)](https://github.com/Project-OSRM/osrm-backend/stargazers)  
+  High-performance C++ routing engine for shortest paths, turn-by-turn navigation, and distance matrices on OpenStreetMap road networks.
 
-### Additional Strong Open-Source Options
+- **[Valhalla](https://github.com/valhalla/valhalla)** [![GitHub stars](https://img.shields.io/github/stars/valhalla/valhalla?style=social&color=white)](https://github.com/valhalla/valhalla/stargazers)  
+  Open-source routing engine and accompanying libraries for tiled road-network routing, isochrones, and multimodal logistics.
 
+- **[GDAL](https://github.com/OSGeo/gdal)** [![GitHub stars](https://img.shields.io/github/stars/OSGeo/gdal?style=social&color=white)](https://github.com/OSGeo/gdal/stargazers)  
+  Foundational open-source translator library for raster and vector geospatial data formats powering nearly every modern GIS pipeline.
 
+- **[Nominatim](https://github.com/osm-search/Nominatim)** [![GitHub stars](https://img.shields.io/github/stars/osm-search/Nominatim?style=social&color=white)](https://github.com/osm-search/Nominatim/stargazers)  
+  Open-source geocoding and reverse-geocoding search engine for OpenStreetMap data.
 
-- **[Traccar](https://github.com)** for open-source real-time GPS fleet tracking and live operational telemetry mapping.
+- **[GeoServer](https://github.com/geoserver/geoserver)** [![GitHub stars](https://img.shields.io/github/stars/geoserver/geoserver?style=social&color=white)](https://github.com/geoserver/geoserver/stargazers)  
+  Enterprise-grade open-source Java server for publishing, editing, and styling vector and raster geospatial data via OGC standards.
 
-- **[uMap](https://github.com)** for lightweight, self-hosted collaborative custom map creation on top of OpenStreetMap layers.
+- **[Martin (MapLibre Tile Server)](https://github.com/maplibre/martin)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/martin?style=social&color=white)](https://github.com/maplibre/martin/stargazers)  
+  Blazing-fast open-source Rust vector tile server generating Mapbox Vector Tiles (MVT) on the fly directly from PostGIS, PMTiles, and MBTiles.
 
-- **[Mergin Maps / QField](https://github.com)** for open-source mobile field data collection and offline operational map synchronization with QGIS.
+- **[OpenStreetMap iD Editor](https://github.com/openstreetmap/iD)** [![GitHub stars](https://img.shields.io/github/stars/openstreetmap/iD?style=social&color=white)](https://github.com/openstreetmap/iD/stargazers)  
+  Friendly, browser-based JavaScript map editor for collaborative OpenStreetMap feature editing.
 
-- **[Baremaps (Apache)](https://github.com)** for building custom OpenStreetMap vector tile pipelines and IP-to-location databases in Java.
+- **[PMTiles](https://github.com/protomaps/PMTiles)** [![GitHub stars](https://img.shields.io/github/stars/protomaps/PMTiles?style=social&color=white)](https://github.com/protomaps/PMTiles/stargazers)  
+  Cloud-native single-file archive format enabling serverless vector and raster map tile hosting directly from S3-compatible object storage.
 
-- Many community **TAK Server (FreeTAKServer)**, **Meshtastic**, and **AIS/ADS-B** integrations for tactical, off-grid, and live situational awareness mapping.
+- **[TileServer GL](https://github.com/maptiler/tileserver-gl)** [![GitHub stars](https://img.shields.io/github/stars/maptiler/tileserver-gl?style=social&color=white)](https://github.com/maptiler/tileserver-gl/stargazers)  
+  Open-source map server supporting both vector and raster tiles, server-side rendering, and custom MapLibre GL styles from MBTiles and PMTiles.
 
+- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
+  Spatial database extender for PostgreSQL adding support for geographic objects, spatial indexing, and SQL location queries.
 
+- **[OpenRouteService](https://github.com/GIScience/openrouteservice)** [![GitHub stars](https://img.shields.io/github/stars/GIScience/openrouteservice?style=social&color=white)](https://github.com/GIScience/openrouteservice/stargazers)  
+  Open-source routing service providing directions, isochrones, time-distance matrices, and disaster-aware routing on OpenStreetMap.
 
-**Frameworks for building custom systems**: Combine **PostGIS** (spatial backend) with **Martin** or **pg_tileserv** (dynamic vector tiles), **Tile38** (live geofencing & telemetry), and **MapLibre GL JS + deck.gl** or **TerriaJS** for a complete, high-performance open-source geospatial operations platform.
+- **[GeoNode](https://github.com/GeoNode/geonode)** [![GitHub stars](https://img.shields.io/github/stars/GeoNode/geonode?style=social&color=white)](https://github.com/GeoNode/geonode/stargazers)  
+  Open-source geospatial content management system (CMS) and spatial data infrastructure (SDI) for publishing, styling, and collaborating on operational map layers.
 
+- **[uMap](https://github.com/umap-project/umap)** [![GitHub stars](https://img.shields.io/github/stars/umap-project/umap?style=social&color=white)](https://github.com/umap-project/umap/stargazers)  
+  Lightweight, self-hosted collaborative custom map creation platform built on top of OpenStreetMap layers.
 
+- **[Tippecanoe](https://github.com/felt/tippecanoe)** [![GitHub stars](https://img.shields.io/github/stars/felt/tippecanoe?style=social&color=white)](https://github.com/felt/tippecanoe/stargazers)  
+  High-performance CLI builder for creating scale-independent vector tilesets from large GeoJSON and FlatGeobuf collections.
 
-## How to Contribute
+- **[Tegola](https://github.com/go-spatial/tegola)** [![GitHub stars](https://img.shields.io/github/stars/go-spatial/tegola?style=social&color=white)](https://github.com/go-spatial/tegola/stargazers)  
+  Open-source vector tile server written in Go supporting PostGIS, GeoPackage, and SAP HANA Spatial with built-in tile caching.
 
+- **[QField](https://github.com/opengisch/QField)** [![GitHub stars](https://img.shields.io/github/stars/opengisch/QField?style=social&color=white)](https://github.com/opengisch/QField/stargazers)  
+  Open-source mobile field data collection app for offline operational map synchronization with QGIS.
 
+- **[TerriaJS](https://github.com/TerriaJS/terriajs)** [![GitHub stars](https://img.shields.io/github/stars/TerriaJS/terriajs?style=social&color=white)](https://github.com/TerriaJS/terriajs/stargazers)  
+  Open-source framework for building rich, federated 3D/2D spatial data catalogs and operational digital twins powered by CesiumJS and Leaflet.
+
+- **[pg_tileserv](https://github.com/CrunchyData/pg_tileserv)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/pg_tileserv?style=social&color=white)](https://github.com/CrunchyData/pg_tileserv/stargazers)  
+  Lightweight Go microservice exposing PostGIS spatial tables and SQL functions directly as dynamic vector tiles.
+
+- **[MapStore](https://github.com/geosolutions-it/MapStore2)** [![GitHub stars](https://img.shields.io/github/stars/geosolutions-it/MapStore2?style=social&color=white)](https://github.com/geosolutions-it/MapStore2/stargazers)  
+  Open-source WebGIS framework built on OpenLayers, Leaflet, and Cesium enabling organizations to create, manage, and share operational maps and dashboards.
+
+- **[Apache Baremaps](https://github.com/apache/incubator-baremaps)** [![GitHub stars](https://img.shields.io/github/stars/apache/incubator-baremaps?style=social&color=white)](https://github.com/apache/incubator-baremaps/stargazers)  
+  Open-source toolkit for building custom OpenStreetMap vector tile pipelines and IP-to-location databases in Java.
+
+- **[Lizmap Web Client](https://github.com/3liz/lizmap-web-client)** [![GitHub stars](https://img.shields.io/github/stars/3liz/lizmap-web-client?style=social&color=white)](https://github.com/3liz/lizmap-web-client/stargazers)  
+  Open-source web application that turns QGIS Server projects into full-featured, permission-controlled web GIS portals with editing and reporting tools.
+
+> 💡 **Reference Architecture**: Combine **PostGIS** (spatial backend) with **Martin** or **pg_tileserv** (dynamic vector tiles), **Tile38** (live geofencing & telemetry), and **MapLibre GL JS + deck.gl** or **TerriaJS** for a complete, high-performance open-source geospatial operations platform.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
+4. Submit a PR with a short explanation.
 
 Star the repo if you find it useful!
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Geospatial-Operations-Mapping&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Geospatial-Operations-Mapping&type=date&legend=top-left)
 
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Geospatial operations platforms must comply with map data attribution requirements (e.g., ODbL for OpenStreetMap), satellite licensing terms, and location privacy regulations.
-
 - Self-hosted operational mapping deployments require proper authentication, TLS encryption, tile caching, and high-availability infrastructure for mission-critical use.
-
-
 
 ---
 
-
-
 **Made for geospatial operations teams, GIS developers, logistics engineers, and emergency responders.**  
-
 Let's make operational mapping more open, real-time, and collaborative.
-
-## ⭐ Star History
-
-<a href="https://star-history.com/#ishandutta2007/Awesome-Geospatial-Operations-Mapping&Timeline" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Geospatial-Operations-Mapping_growth.svg">
-    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Geospatial-Operations-Mapping_growth.svg">
-  </picture>
-</a>

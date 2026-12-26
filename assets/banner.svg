@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Geospatial Operations &amp; Mapping Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="50%" stop-color="#0b1d33"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <pattern id="geoGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.75" stroke-opacity="0.45"/>
+    </pattern>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#020813" flood-opacity="0.9"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#geoGrid)"/>
+
+  <!-- Animated Ambient Orbs (Background Layer) -->
+  <circle cx="200" cy="100" r="170" fill="url(#orbCyan)">
+    <animate attributeName="cx" values="180;240;180" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;130;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1000" cy="220" r="190" fill="url(#orbEmerald)">
+    <animate attributeName="cx" values="1020;960;1020" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Geospatial Vector Routes (Background Layer) -->
+  <path d="M 40 250 Q 260 150 480 220 T 920 140 T 1160 80" fill="none" stroke="url(#routeGrad)" stroke-width="2" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" values="0;-56" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 80 70 Q 340 160 600 85 T 1120 230" fill="none" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" values="0;40" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Animated Telemetry Nodes (Background Layer) -->
+  <g fill="#00e5ff">
+    <circle cx="130" cy="215" r="4">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="130" cy="215" r="12" fill="none" stroke="#00e5ff" stroke-width="1.2">
+      <animate attributeName="r" values="6;22" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="1065" cy="115" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1065" cy="115" r="12" fill="none" stroke="#10b981" stroke-width="1.2">
+      <animate attributeName="r" values="6;24" dur="3.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Protective Backdrop for Title & Subtitle -->
+  <rect x="110" y="68" width="980" height="184" rx="14" fill="#071322" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Foreground Title & Subtitle (Always on Top) -->
+  <g text-anchor="middle" filter="url(#textShadow)">
+    <text x="600" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.4">
+      Awesome Geospatial Operations &amp; Mapping
+    </text>
+    <text x="600" y="176" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#93c5fd">
+      Curated SaaS Platforms &amp; Open-Source Web GIS Ecosystem
+    </text>
+    <text x="600" y="216" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#6ee7b7" letter-spacing="0.6">
+      Real-Time Situational Awareness • Vector Tile Servers • Collaborative Mapping • Spatial Telemetry
+    </text>
+  </g>
+</svg>
