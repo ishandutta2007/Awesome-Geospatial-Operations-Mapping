@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Gaia](https://palantir.com)**  
-
-  Collaborative operational mapping platform enabling multi-domain teams to synchronize live telemetry, satellite feeds, and shared geospatial overlays in real time.
-
-
-
-- **[Esri ArcGIS Online & Enterprise](https://esri.com)**  
-
-  Comprehensive cloud and enterprise GIS ecosystem for operational dashboards, field data collection, real-time IoT tracking, and collaborative web mapping.
-
-
-
-- **[CARTO](https://carto.com)**  
-
-  Cloud-native location intelligence and mapping platform running directly on enterprise data warehouses for interactive spatial workflows and operational map publishing.
-
-
-
-- **[Mapbox](https://mapbox.com)**  
-
-  Developer-focused mapping and location platform offering custom vector styles, live traffic/navigation SDKs, high-scale map rendering, and global geocoding APIs.
-
-
-
-- **[Felt](https://felt.com)**  
-
-  Modern, browser-native collaborative mapping platform enabling teams to upload spatial files, draw annotations, style layers, and share interactive maps instantly.
-
-
-
-- **[Kepler.gl (Foursquare Studio)](https://foursquare.com)**  
-
-  Hosted cloud geospatial analytics and visualization studio built on Kepler.gl for large-scale operational movement, hexbin aggregation, and deck.gl rendering.
-
-
-
-- **[QGIS Cloud](https://qgiscloud.com)**  
-
-  Hosted spatial data infrastructure allowing QGIS desktop users to publish maps, OGC web services (WMS/WFS), and PostGIS databases directly to the web.
-
-
-
-- **[Hexagon M.App Enterprise](https://hexagon.com)**  
-
-  Dynamic spatial business intelligence and operational mapping suite combining real-time sensor feeds, 3D visualization, and custom operational workflows.
-
-
-
-- **[Orbital Insight (Privateer)](https://orbitalinsight.com)**  
-
-  Geospatial operations and intelligence platform fusing multi-sensor satellite imagery with AIS/ADS-B and mobile telemetry for global supply chain and activity monitoring.
-
-
-
-- **[BlackSky Spectra](https://blacksky.com)**  
-
-  Real-time space-based intelligence and tasking platform delivering rapid-revisit satellite imagery, automated site monitoring, and event alerts for operational awareness.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Gaia](https://palantir.com)** | Collaborative operational mapping platform enabling multi-domain teams to synchronize live telemetry, satellite feeds, and shared geospatial overlays in real time. | Enterprise/Government contracts (multi-million-dollar annual deployments; no public self-serve rate card) | No self-serve free trial; evaluated via guided AIP Bootcamps (multi-day enterprise workshops on customer data) | ~$450B–$500B market cap (~$7.3B–$8.5B annual revenue) |
+| **[Hexagon M.App Enterprise](https://hexagon.com)** | Dynamic spatial business intelligence and operational mapping suite combining real-time sensor feeds, 3D visualization, and custom operational workflows. | Enterprise licensing (quote-based by deployment type and user seats; no public self-serve tier) | No public self-serve free trial; proof-of-concept (PoC) evaluations arranged via Hexagon sales | ~$27B–$28B market cap (~$3.7B–$5.5B annual revenue) |
+| **[Esri ArcGIS Online & Enterprise](https://esri.com)** | Comprehensive cloud and enterprise GIS ecosystem for operational dashboards, field data collection, real-time IoT tracking, and collaborative web mapping. | Viewer from ~$100–$150/yr; Creator from ~$500–$700+/yr (annual User Type licensing) | 21-day free trial with ~400 service credits (data retained 30 days post-trial) | ~$1.3B–$1.5B+ annual revenue (private) |
+| **[Mapbox](https://mapbox.com)** | Developer-focused mapping and location platform offering custom vector styles, live traffic/navigation SDKs, high-scale map rendering, and global geocoding APIs. | $5.00 per 1,000 web map loads; $4.00 per 1,000 mobile MAU; $0.75 per 1,000 geocoding requests | Free forever up to 50,000 web map loads/mo, 25,000 mobile MAU/mo, and 100,000 geocoding requests/mo | ~$1.3B valuation (~$90M–$100M+ ARR) |
+| **[BlackSky Spectra](https://blacksky.com)** | Real-time space-based intelligence and tasking platform delivering rapid-revisit satellite imagery, automated site monitoring, and event alerts for operational awareness. | Enterprise/Government On-Demand & Assured tasking subscriptions (no public rate card) | No public self-serve free trial; short-term tasking & analytics pilots arranged via sales | ~$650M–$750M market cap (~$130M–$144M annual revenue) |
+| **[Kepler.gl (Foursquare Studio)](https://foursquare.com)** | Hosted cloud geospatial analytics and visualization studio built on Kepler.gl for large-scale operational movement, hexbin aggregation, and deck.gl rendering. | Spatial Desktop from $25/mo; Spatial Workbench from $250/mo + compute | Free forever tier ($0) with 1 GB cloud storage and core Kepler.gl imports (CSV, GeoJSON, Shapefiles) | ~$350M–$400M peak valuation (~$55M–$100M ARR) |
+| **[CARTO](https://carto.com)** | Cloud-native location intelligence and mapping platform running directly on enterprise data warehouses for interactive spatial workflows and operational map publishing. | Enterprise Small from ~$199/mo (annual) or Pay-As-You-Go warehouse consumption | 30-day free evaluation trial with demo datasets and CARTO Data Warehouse (non-production, non-extendable) | ~$134M–$188M valuation (~$27M–$29M ARR) |
+| **[Orbital Insight (Privateer)](https://orbitalinsight.com)** | Geospatial operations and intelligence platform fusing multi-sensor satellite imagery with AIS/ADS-B and mobile telemetry for global supply chain and activity monitoring. | Sales-led enterprise & government contracts (no public self-serve pricing) | No public free trial or self-serve evaluation; custom enterprise/government procurement demos only | ~$56.5M–$73M+ funding (~$10M–$20M est. Privateer rev; ~$40M+ pre-acq Orbital Insight rev) |
+| **[Felt](https://felt.com)** | Modern, browser-native collaborative mapping platform enabling teams to upload spatial files, draw annotations, style layers, and share interactive maps instantly. | Team/Business from ~$199–$749/mo (~$49–$59/mo extra seats); Developer add-on from $1,000/mo | Free forever tier for individuals with capped public map views and Felt AI credits (free viewers on all plans) | ~$50M–$100M est. valuation ($34.5M funding) |
+| **[QGIS Cloud](https://qgiscloud.com)** | Hosted spatial data infrastructure allowing QGIS desktop users to publish maps, OGC web services (WMS/WFS), and PostGIS databases directly to the web. | Pro tier at €65/mo (adds private password-protected maps and web editing) | Free forever Basic tier: 1 PostGIS DB, 50 MB storage, max 10 concurrent connections, public maps only (non-commercial) | Private Swiss SMB (Sourcepole AG; revenue/valuation not publicly disclosed) |
 
 
 
