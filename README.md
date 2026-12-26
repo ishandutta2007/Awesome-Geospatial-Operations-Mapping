@@ -295,3 +295,12 @@ Star the repo if you find it useful!
 **Made for geospatial operations teams, GIS developers, logistics engineers, and emergency responders.**  
 
 Let's make operational mapping more open, real-time, and collaborative.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Geospatial-Operations-Mapping&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Geospatial-Operations-Mapping_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Geospatial-Operations-Mapping_growth.svg">
+  </picture>
+</a>
