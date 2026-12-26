@@ -162,6 +162,15 @@ Star the repo if you find it useful!
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Geospatial-Operations-Mapping&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Geospatial-Operations-Mapping&type=date&legend=top-left)
 
+## 💖 Support
+
+Thank you for exploring **Awesome Geospatial Operations & Mapping**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new platforms and open-source tools
+- 📢 **Share** it with your geospatial, GIS, and engineering communities
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
 ## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
